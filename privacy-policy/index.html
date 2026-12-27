@@ -323,10 +323,45 @@
         Kivo Live uses third-party services to provide certain features.
     </p>
 
-    <h3>Huawei</h3>
+    <h3>Device ID-Based Account Registration and Login</h3>
 
     <p>
-       Huawei Mobile Services (HMS) may be used for Huawei Account Sign-In and other supported Huawei services.
+       Kivo Live uses Android device identifiers to create and manage user accounts through Firebase Cloud Firestore.
+
+When a user taps the "Login User" button for the first time, the application retrieves the Android ID associated with the app installation and checks whether an account with this identifier already exists in our Firestore database.
+
+- If an account already exists, the user is automatically logged into their existing Kivo Live account.
+- If no account exists, a new Kivo Live account is automatically created and the device identifier is saved in Firebase Cloud Firestore.
+
+When the user closes and reopens the application, Kivo Live checks the same device identifier to retrieve the existing account and log the user in automatically.
+
+No email address, phone number, Google account, Facebook account, or password is required for this login method.
+
+Device Information Collection
+
+We collect and process the Android ID for the following purposes:
+
+- Creating and identifying user accounts.
+- Automatically logging users into their existing accounts.
+- Preventing duplicate account registrations on the same device.
+- Maintaining account continuity and protecting account security.
+
+The device identifier and associated account information are stored in Firebase Cloud Firestore.
+
+Account Deletion
+
+Users can request deletion of their Kivo Live accounts and associated data by contacting:
+
+admin@kivolive.live
+
+Account deletion requests will be processed in accordance with our data retention and deletion policies.
+
+Third-Party Services
+
+Kivo Live uses Google Firebase Cloud Firestore to store account identifiers and associated account information.
+
+Google Privacy Policy:
+https://policies.google.com/privacy
     </p>
 
     <h3>Firebase</h3>
